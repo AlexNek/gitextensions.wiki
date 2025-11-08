@@ -75,6 +75,8 @@ git config commit.template .git_commit_msg.txt
 2. Go to `Settings` → `Git Extensions` → `Commit Dialog`
 3. Look for the commit template section
 
+![image](images/GE_CommitTemplate1.jpg)
+![image](images/GE_CommitTemplate2.jpg)
 **Features available:**
 - **Registered Templates**: Templates provided by Git Extensions plugins
 - **Custom Templates**: User-defined templates stored in Git Extensions settings
@@ -101,7 +103,7 @@ git config commit.template .git_commit_msg.txt
 2. Go to `Settings` → `Git` → `Config`
 3. In the "Path to commit template" field, enter the path to your template file
 4. Save settings
-
+![image](images/GE_GitConfig.jpg)
 **How it works:**
 - Git Extensions reads the `commit.template` setting from Git configuration
 - The specified file is loaded as the commit template
